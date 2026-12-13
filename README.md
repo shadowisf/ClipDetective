@@ -6,6 +6,8 @@ There are 50 series, each with three short clips. You play straight away in the 
 
 <img width="1680" alt="Clip Detective" src="https://github.com/user-attachments/assets/486139ef-6a32-42e5-94a6-2f78c65e3ce0" />
 
+<br>
+
 ## How to play
 
 1. On the home page, pick **series mode**. (**Movies mode** is a "coming soon" page for now.)
@@ -25,6 +27,8 @@ There are 50 series, each with three short clips. You play straight away in the 
 A show you've already guessed isn't picked again, and the same clip never plays twice in a row. Guesses must match the title exactly, ignoring case. Sound effects play for right and wrong guesses.
 
 The game page blocks play, pause and seek from keyboard media keys, headphones and the OS media controls, so a clip can't be paused or rewound.
+
+<br>
 
 ## Tech stack
 
@@ -59,6 +63,8 @@ Each show in [`src/utils/SeriesUtils.ts`](src/utils/SeriesUtils.ts) has a title 
 To add a show, upload its three clips with those names and add an entry to the `series` list.
 
 The app doesn't sign anyone in, so the clips need to be publicly readable. Firebase Storage rules aren't in this repository; set them in the Firebase console to allow reads and deny all writes.
+
+<br>
 
 ## Running it locally
 
@@ -96,6 +102,8 @@ npm run lint
 ```
 
 There are no automated tests.
+
+<br>
 
 ## Deploying
 
